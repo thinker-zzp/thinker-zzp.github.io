@@ -36,7 +36,7 @@ window.HOMEPAGE_EN = {
   researchTitle: 'Research Experience',
   projectTitle: 'Parameter Learning for NeuroEA',
   projectDate: '2025 – Present',
-  projectDetail: 'Project Lead · National Undergraduate Innovation & Entrepreneurship Program',
+  projectDetail: 'National Undergraduate Innovation & Entrepreneurship Program',
   researchPoint1: 'Designed and implemented a SAC-based configuration framework combining static priors with population-aware dynamic residual control for trainable evolutionary algorithms (NeuroEA).',
   researchPoint2: 'Built the training and evaluation pipeline, running baseline comparisons, ablation studies, parameter sensitivity analyses, and statistical significance tests across benchmark problems.',
   researchPoint3: 'Led manuscript writing and open-source code release; the resulting first-author paper was accepted to EIC 2026 as an oral presentation.',
