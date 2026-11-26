@@ -56,15 +56,19 @@ html[lang="zh-CN"] .bio-focus{font-size:15px;line-height:1.9}
 .paper-meta-row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 18px;margin-top:7px;font-size:12px}
 .paper-venue{display:inline-flex;align-items:center;flex-wrap:wrap;gap:8px;color:var(--muted)}
 .venue-badge{display:inline-block;padding:1px 7px;border-radius:3px;background:var(--selection);border:1px solid var(--selection-line);color:var(--accent);font-size:11px;font-weight:600;line-height:1.5}
+.status-badge{display:inline-block;padding:1px 8px;border-radius:3px;background:#e6f4ea;border:1px solid #b7dfc2;color:#1e6b3a;font-size:11px;font-weight:600;line-height:1.5;white-space:nowrap;flex-shrink:0}
+:root[data-theme="warm"] .status-badge{background:#edf4ea;border-color:#c6d9bf;color:#35633e}
 .publication-links{display:flex;gap:16px;font-size:12px}
 .publication-links button{font-size:12px}
 .paper-summary{margin-top:8px}
+.compact-edu strong{font-weight:600;color:var(--ink)}
+.edu-detail{color:var(--muted)}
 .research-points{margin:8px 0 0;padding-left:18px;font-size:13px;line-height:1.78;color:var(--ink)}
 .research-points li+li{margin-top:4px}
 @media(min-width:1600px){
   .bio-focus,html[lang="zh-CN"] .bio-focus{font-size:17px;line-height:1.85}
   .entry-date,.paper-meta-row,.publication-links,.publication-links button{font-size:13px}
-  .venue-badge{font-size:12px}
+  .venue-badge,.status-badge{font-size:12px}
   .research-points{font-size:14px;line-height:1.82}
 }
 @media(max-width:760px){.bio-focus,html[lang="zh-CN"] .bio-focus{font-size:14px}}

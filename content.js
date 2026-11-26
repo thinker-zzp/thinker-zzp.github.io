@@ -23,11 +23,20 @@ window.HOMEPAGE_EN = {
   /* About */
   compactBio: 'I am Zhipeng Zhang, an undergraduate in the Computer Science Turing Class at Anhui University (enrolled 2024), ranking 15/231 (top 6.5%) over my first four semesters.',
   bioFocus: 'My research focuses on reinforcement learning, evolutionary computation, and dynamic algorithm configuration, particularly RL-based parameter control for evolutionary algorithms. I am also interested in NLP and LLM agents.',
-  compactEducation: 'Anhui University · Discipline Evaluation in Computer Science & Technology: B+',
+
+  /* Education & Exchange */
+  educationTitle: 'Education & Exchange',
+  eduAhu: 'Anhui University',
+  eduAhuDetail: ' · B.Eng. in Computer Science (Turing Class) · Discipline Evaluation: B+',
+  eduAhuDate: '2024 – Present',
+  eduUts: 'University of Technology Sydney (UTS)',
+  eduUtsDetail: ' · Short-Term Exchange',
+  eduUtsDate: 'Aug 2026',
 
   /* Publications */
   publicationsTitle: 'Publications',
-  paperStatus: 'EIC 2026 (EI Conference, Non-CCF) · First Author · Accepted',
+  paperAccepted: 'Accepted',
+  paperStatus: 'EIC 2026 (EI, Non-CCF) · First Author',
   paperCode: 'Code',
   citationButton: 'Cite',
   paperSummary: 'Proposes a two-stage Soft Actor-Critic (SAC) framework for dynamic configuration of trainable evolutionary algorithms: first learning a static parameter prior, then applying constrained continuous residuals conditioned on population states during optimization.',
@@ -37,9 +46,9 @@ window.HOMEPAGE_EN = {
   projectTitle: 'Parameter Learning for NeuroEA',
   projectDate: '2025 – Present',
   projectDetail: 'National Undergraduate Innovation & Entrepreneurship Program',
-  researchPoint1: 'Designed and implemented a SAC-based configuration framework combining static priors with population-aware dynamic residual control for trainable evolutionary algorithms (NeuroEA).',
+  researchPoint1: 'Designed and implemented a SAC-based configuration framework combining static priors with dynamic residual control for trainable evolutionary algorithms (NeuroEA), resulting in a first-author oral paper at EIC 2026 with open-source code.',
   researchPoint2: 'Built the training and evaluation pipeline, running baseline comparisons, ablation studies, parameter sensitivity analyses, and statistical significance tests across benchmark problems.',
-  researchPoint3: 'Led manuscript writing and open-source code release; the resulting first-author paper was accepted to EIC 2026 as an oral presentation.',
+  researchPoint3: 'Ongoing work on multi-agent parameter configuration for NeuroEA, exploring state-conditioned parameter generation and cross-problem generalization (in preparation for SWEVO).',
 
   /* Honors & Awards */
   honorsTitle: 'Awards & Honors',
