@@ -44,5 +44,30 @@ h2{font-size:21px}h3{font-size:16px}
 .rl-preview{background:var(--selection)}
 dialog{background:var(--surface)}
 ::selection{background:var(--selection-line)}
+
+/* Flatter, cleaner academic section hierarchy (Publications / Research / Awards). */
+.bio-focus{font-size:15px;line-height:1.8;color:var(--ink);margin-top:8px}
+html[lang="zh-CN"] .bio-focus{font-size:15px;line-height:1.9}
+.academic-content .chapter{margin-top:26px}
+.academic-content h2{padding-bottom:7px;border-bottom:1px solid var(--line);margin-bottom:13px}
+.entry-item+.entry-item{margin-top:18px;padding-top:16px;border-top:1px dashed var(--line)}
+.entry-heading{display:flex;justify-content:space-between;align-items:baseline;gap:18px}
+.entry-date{font-size:12px;color:var(--muted);white-space:nowrap}
+.paper-meta-row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 18px;margin-top:7px;font-size:12px}
+.paper-venue{display:inline-flex;align-items:center;flex-wrap:wrap;gap:8px;color:var(--muted)}
+.venue-badge{display:inline-block;padding:1px 7px;border-radius:3px;background:var(--selection);border:1px solid var(--selection-line);color:var(--accent);font-size:11px;font-weight:600;line-height:1.5}
+.publication-links{display:flex;gap:16px;font-size:12px}
+.publication-links button{font-size:12px}
+.paper-summary{margin-top:8px}
+.research-points{margin:8px 0 0;padding-left:18px;font-size:13px;line-height:1.78;color:var(--ink)}
+.research-points li+li{margin-top:4px}
+@media(min-width:1600px){
+  .bio-focus,html[lang="zh-CN"] .bio-focus{font-size:17px;line-height:1.85}
+  .entry-date,.paper-meta-row,.publication-links,.publication-links button{font-size:13px}
+  .venue-badge{font-size:12px}
+  .research-points{font-size:14px;line-height:1.82}
+}
+@media(max-width:760px){.bio-focus,html[lang="zh-CN"] .bio-focus{font-size:14px}}
 @media(max-width:600px){.header-inner{flex-wrap:wrap;padding:9px 0;gap:7px 12px}.top-nav{margin-left:auto}.appearance-controls{flex-basis:100%;justify-content:flex-end;gap:13px}.theme-select{font-size:11px;padding:4px 6px}}
+@media(max-width:420px){.top-nav a:nth-child(2){display:inline}.entry-heading{flex-wrap:wrap;gap:2px 12px}.entry-date{font-size:11px}}
 @media print{:root,:root[data-theme="warm"]{--paper:white;--ink:#222;--muted:#555;--line:#ddd}}
