@@ -59,7 +59,7 @@ window.HOMEPAGE_EN = {
 
   /* Toy / Open-Source */
   openSourceTitle: 'Toy',
-  openSourceIntro: 'Open-source interactive demos, desktop tools, and mini-games—most runnable right in the browser.',
+  openSourceIntro: 'Interactive open-source algorithm demos built for learning and visualization. Runs directly in the browser.',
   evoStatus: 'Active',
   evoOpen: 'Open Evo Playground live demo',
   evoImageAlt: 'Evo Playground interactive visualization interface',
@@ -68,15 +68,6 @@ window.HOMEPAGE_EN = {
   rlStatus: 'Active',
   rlOpen: 'Open RL Sandbox live demo',
   rlDescription: 'Interactive RL maze sandbox for building custom grids and comparing policy convergence across Q-Learning, SARSA, and Monte Carlo.',
-  rtsStatus: 'Playable',
-  rtsOpen: 'Play Rustline RTS in browser',
-  rtsImageAlt: 'Rustline RTS tactical mini-game screenshot',
-  rtsDescription: 'A tactical browser RTS inspired by Rusted Warfare: capture mineral pools, build factories and turrets, command squads, and defeat the AI commander.',
-  rtsPlay: 'Play Now',
-  todoStatus: 'Agent-Native',
-  todoOpen: 'Open AgentTodo web preview',
-  todoDescription: 'A Flutter desktop checklist and goal manager with a local HTTP API and live-watched JSON workspace, letting Codex, Antigravity, or DSH edit tasks with a single prompt.',
-  todoDemo: 'Web Preview',
 
   /* Contact, Comments & Footer */
   contactTitle: 'Contact',
