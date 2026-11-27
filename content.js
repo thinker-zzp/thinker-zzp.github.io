@@ -63,11 +63,11 @@ window.HOMEPAGE_EN = {
   evoStatus: 'Active',
   evoOpen: 'Open Evo Playground live demo',
   evoImageAlt: 'Evo Playground interactive visualization interface',
-  evoDescription: 'Interactive visualization of GA, PSO, and DE. Adjust hyperparameters in real time and observe how populations explore the search space.',
+  evoDescription: 'Interactive high-dimensional visualization of GA, PSO, and DE with live hyperparameter tuning, dynamic algorithm configuration (DAC), and population diversity curves.',
   evoDemo: 'Live Demo',
   rlStatus: 'Active',
   rlOpen: 'Open RL Sandbox live demo',
-  rlDescription: 'Interactive RL maze sandbox for building custom grids and comparing policy convergence across Q-Learning, SARSA, and Monte Carlo.',
+  rlDescription: 'Interactive RL GridWorld sandbox with custom/random mazes and one-click side-by-side comparison of Q-Learning, SARSA, Expected SARSA, and Monte Carlo.',
 
   /* Contact, Comments & Footer */
   contactTitle: 'Contact',
